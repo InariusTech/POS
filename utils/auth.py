@@ -1,5 +1,5 @@
 """
-Authentication utilities for POS System
+Authentication utilities for TillPoint
 """
 
 import hashlib

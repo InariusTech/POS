@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Point of Sale (POS) System - Multi-User Version
+TillPoint by InariusTech
 Main entry point
 """
 
@@ -39,7 +39,7 @@ def main():
     """Main function to start the POS system"""
     
     print("="*50)
-    print("POS System - Multi-User Version")
+    print("TillPoint by InariusTech")
     print("="*50)
     
     # Initialize database manager
@@ -98,7 +98,7 @@ def main():
             print(f"Warning: Could not setup automatic backup: {e}")
     
     # Create and run the application
-    print("\nStarting POS System...")
+    print("\nStarting TillPoint...")
     print("="*50)
     try:
         root = tk.Tk()

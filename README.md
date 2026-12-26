@@ -1,6 +1,8 @@
-# POS System
+# TillPoint
 
-Desktop point of sale for supermarkets. Python, Tkinter and MySQL. Works offline on a local network, so several cashier computers can share one server.
+By InariusTech.
+
+A desktop point of sale system for supermarkets. Python, Tkinter and MySQL. Works offline on a local network, so several cashier computers can share one server.
 
 ## Features
 

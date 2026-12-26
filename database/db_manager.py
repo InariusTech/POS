@@ -1,5 +1,5 @@
 """
-Database manager for POS System (MySQL Multi-User Version)
+Database manager for TillPoint (MySQL Multi-User Version)
 """
 
 import mysql.connector

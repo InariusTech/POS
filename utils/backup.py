@@ -1,5 +1,5 @@
 """
-Backup utility for POS System (MySQL Multi-User Version)
+Backup utility for TillPoint (MySQL Multi-User Version)
 Handles both manual and automated backups using mysqldump
 """
 

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-POS System - Server Setup Script
+TillPoint - Server Setup Script
 Run this ONCE on the main server computer to set up MySQL database
 """
 
@@ -42,7 +42,7 @@ def install_mysql():
 def setup_database():
     """Set up the POS database and user"""
     print("\n" + "="*60)
-    print("POS System - Database Setup")
+    print("TillPoint - Database Setup")
     print("="*60)
     
     # Get MySQL root password
@@ -151,7 +151,7 @@ def get_server_ip():
 def main():
     """Main setup function"""
     print("\n" + "="*60)
-    print("POS SYSTEM - SERVER SETUP")
+    print("TILLPOINT - SERVER SETUP")
     print("="*60)
     print("\nThis script will set up the MySQL database for multi-user POS")
     print("Run this ONLY on the main server computer!")

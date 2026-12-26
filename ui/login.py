@@ -1,5 +1,5 @@
 """
-Login interface for POS System
+Login interface for TillPoint
 """
 
 import tkinter as tk
@@ -17,7 +17,7 @@ class LoginWindow:
         self.current_user = None
         
         # Configure root window
-        self.root.title("POS System - Login")
+        self.root.title("TillPoint - Login")
         self.root.geometry("500x600")
         self.root.configure(bg=COLORS['background'])
         

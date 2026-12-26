@@ -1,5 +1,5 @@
 """
-Configuration file for POS System (Multi-User Version)
+Configuration file for TillPoint (Multi-User Version)
 Update store details here when client provides them
 """
 

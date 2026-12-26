@@ -1,5 +1,5 @@
 """
-Cashier Dashboard for POS System
+Cashier Dashboard for TillPoint
 """
 
 import tkinter as tk
@@ -30,7 +30,7 @@ class CashierDashboard:
         self.current_view = None
         
         # Configure root window
-        self.root.title(f"POS System - Cashier - {current_user['username']}")
+        self.root.title(f"TillPoint - Cashier - {current_user['username']}")
         self.root.geometry("1400x800")
         self.root.configure(bg=COLORS['background'])
         

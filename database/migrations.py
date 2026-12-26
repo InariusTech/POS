@@ -1,5 +1,5 @@
 """
-Database upgrade (migration) for the POS System.
+Database upgrade (migration) for the TillPoint.
 
 Safe to run many times. It only ADDS what is missing and never deletes data.
 It runs every time the program starts, and again after a backup is restored,

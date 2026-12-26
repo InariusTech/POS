@@ -1,5 +1,5 @@
 """
-Build Script - Convert POS System to Standalone Executable (FIXED for MySQL)
+Build Script - Convert TillPoint to Standalone Executable (FIXED for MySQL)
 Run this to create a .exe file that can run without Python installed
 """
 
@@ -24,7 +24,7 @@ def build_executable():
     """Build standalone executable using PyInstaller with MySQL support"""
     
     print("="*60)
-    print("POS System - Building Standalone Executable (MySQL Fixed)")
+    print("TillPoint - Building Standalone Executable (MySQL Fixed)")
     print("="*60)
     
     # Check if PyInstaller is installed
@@ -215,7 +215,7 @@ def test_mysql_connection():
 def main():
     """Main build process"""
     
-    print("\nPOS System Build Options:")
+    print("\nTillPoint Build Options:")
     print("1. Test MySQL connection first (recommended)")
     print("2. Build executable only")
     print("3. Build + Create deployment package")

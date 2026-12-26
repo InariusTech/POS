@@ -1,5 +1,5 @@
 """
-Custom Report for POS System (Admin)
+Custom Report for TillPoint (Admin)
 
 A self-contained report window. It only READS from the database
 (sales, sale_items, items, users, customers). It does not change any data.
