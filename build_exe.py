@@ -14,10 +14,10 @@ def find_mysql_connector_location():
     try:
         import mysql.connector
         mysql_location = os.path.dirname(mysql.connector.__file__)
-        print(f"✅ Found MySQL Connector at: {mysql_location}")
+        print(f"Found MySQL Connector at: {mysql_location}")
         return mysql_location
     except ImportError:
-        print("❌ MySQL Connector not found!")
+        print("MySQL Connector not found!")
         return None
 
 def build_executable():
@@ -31,11 +31,11 @@ def build_executable():
     try:
         import PyInstaller
     except ImportError:
-        print("\n❌ PyInstaller not installed!")
+        print("\nPyInstaller not installed!")
         print("\nInstalling PyInstaller...")
         subprocess.run([sys.executable, "-m", "pip", "install", "pyinstaller"], check=True)
     
-    print("\n✅ PyInstaller ready")
+    print("\nPyInstaller ready")
     
     # Find MySQL connector location
     mysql_path = find_mysql_connector_location()
@@ -80,35 +80,35 @@ def build_executable():
         # On Linux/Mac, replace semicolons with colons
         build_command = [cmd.replace(';', ':') if '--add-data' in cmd else cmd for cmd in build_command]
     
-    print("\n📦 Building executable with MySQL authentication support...")
-    print("⚠️  Note: Using --onedir (folder) instead of --onefile for reliability")
+    print("\nBuilding executable with MySQL authentication support...")
+    print("Note: Using --onedir (folder) instead of --onefile for reliability")
     print("This may take 3-7 minutes...\n")
     
     try:
         subprocess.run(build_command, check=True)
         
         print("\n" + "="*60)
-        print("✅ BUILD SUCCESSFUL!")
+        print("BUILD SUCCESSFUL!")
         print("="*60)
         
-        print("\n📁 Output locations:")
+        print("\nOutput locations:")
         print("  - Executable folder: dist/POS_System/")
         print("  - Main executable: dist/POS_System/POS_System.exe")
         print("  - Build files: build/")
         print("  - Spec file: POS_System.spec")
         
-        print("\n📝 Next steps:")
+        print("\nNext steps:")
         print("1. Test the executable: dist/POS_System/POS_System.exe")
         print("2. Copy entire 'dist/POS_System' folder to target computers")
         print("3. Create desktop shortcut to POS_System.exe inside the folder")
         
-        print("\n⚠️  CRITICAL - Deployment Requirements:")
-        print("✅ Copy the ENTIRE 'dist/POS_System' folder (not just the .exe)")
-        print("✅ config.py is already included in the folder")
-        print("✅ assets/ folder is already included")
-        print("✅ All MySQL plugins are bundled")
+        print("\nCRITICAL - Deployment Requirements:")
+        print("Copy the ENTIRE 'dist/POS_System' folder (not just the .exe)")
+        print("config.py is already included in the folder")
+        print("assets/ folder is already included")
+        print("All MySQL plugins are bundled")
         
-        print("\n💡 For client computers:")
+        print("\nFor client computers:")
         print("1. Edit config.py in the POS_System folder")
         print("2. Change 'host': 'localhost' to 'host': 'SERVER_IP'")
         print("3. Example: 'host': '192.168.1.100'")
@@ -116,8 +116,8 @@ def build_executable():
         return True
         
     except subprocess.CalledProcessError as e:
-        print(f"\n❌ Build failed: {e}")
-        print("\n💡 Troubleshooting:")
+        print(f"\nBuild failed: {e}")
+        print("\nTroubleshooting:")
         print("1. Make sure mysql-connector-python is installed:")
         print("   pip install mysql-connector-python")
         print("2. Try running with --debug option")
@@ -140,10 +140,10 @@ def create_deployment_package():
     # Copy executable
     if os.path.exists("dist/POS_System.exe"):
         shutil.copy("dist/POS_System.exe", deploy_folder)
-        print("✅ Copied POS_System.exe")
+        print("Copied POS_System.exe")
     elif os.path.exists("dist/POS_System"):  # Linux/Mac
         shutil.copy("dist/POS_System", deploy_folder)
-        print("✅ Copied POS_System")
+        print("Copied POS_System")
     
     # Copy necessary files
     files_to_copy = [
@@ -156,7 +156,7 @@ def create_deployment_package():
     for file in files_to_copy:
         if os.path.exists(file):
             shutil.copy(file, deploy_folder)
-            print(f"✅ Copied {file}")
+            print(f"Copied {file}")
     
     # Copy folders
     folders_to_copy = ["assets", "backups", "receipts", "reports"]
@@ -166,15 +166,15 @@ def create_deployment_package():
             shutil.copytree(folder, os.path.join(deploy_folder, folder))
         else:
             os.makedirs(os.path.join(deploy_folder, folder))
-        print(f"✅ Created {folder}/ folder")
+        print(f"Created {folder}/ folder")
     
-    print(f"\n✅ Deployment package created: {deploy_folder}/")
+    print(f"\nDeployment package created: {deploy_folder}/")
     print("\nContents:")
     for item in os.listdir(deploy_folder):
         print(f"  - {item}")
     
-    print("\n📦 This folder is ready to copy to client computers!")
-    print("\n⚠️  IMPORTANT FOR CLIENTS:")
+    print("\nThis folder is ready to copy to client computers!")
+    print("\nIMPORTANT FOR CLIENTS:")
     print("Edit config.py and change:")
     print("  'host': 'localhost'  →  'host': 'SERVER_IP_ADDRESS'")
 
@@ -186,30 +186,30 @@ def test_mysql_connection():
     
     try:
         import mysql.connector
-        print("✅ mysql.connector imported successfully")
+        print("mysql.connector imported successfully")
         
         # Try to list authentication plugins
         import mysql.connector.plugins
-        print("✅ mysql.connector.plugins available")
+        print("mysql.connector.plugins available")
         
         try:
             import mysql.connector.plugins.mysql_native_password
-            print("✅ mysql_native_password plugin available")
+            print("mysql_native_password plugin available")
         except ImportError:
-            print("⚠️  mysql_native_password plugin not found")
+            print("mysql_native_password plugin not found")
         
         try:
             import mysql.connector.plugins.caching_sha2_password
-            print("✅ caching_sha2_password plugin available")
+            print("caching_sha2_password plugin available")
         except ImportError:
-            print("⚠️  caching_sha2_password plugin not found")
+            print("caching_sha2_password plugin not found")
         
-        print("\n✅ MySQL connector looks good!")
+        print("\nMySQL connector looks good!")
         return True
         
     except ImportError as e:
-        print(f"❌ MySQL connector issue: {e}")
-        print("\n💡 Install with: pip install mysql-connector-python")
+        print(f"MySQL connector issue: {e}")
+        print("\nInstall with: pip install mysql-connector-python")
         return False
 
 def main():

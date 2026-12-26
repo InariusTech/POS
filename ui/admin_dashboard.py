@@ -92,7 +92,7 @@ class AdminDashboard:
         # Stock Up button with dropdown
         stockup_btn = tk.Button(
             menu_frame,
-            text="📦 Stock Up",
+            text="Stock Up",
             font=("Arial", 12),
             bg=COLORS['secondary'],
             fg=COLORS['white'],
@@ -108,7 +108,7 @@ class AdminDashboard:
         # Edit Inventory button
         edit_inventory_btn = tk.Button(
             menu_frame,
-            text="✏️ Edit Inventory",
+            text="Edit Inventory",
             font=("Arial", 12),
             bg=COLORS['secondary'],
             fg=COLORS['white'],
@@ -124,7 +124,7 @@ class AdminDashboard:
         # Price History button
         price_history_btn = tk.Button(
             menu_frame,
-            text="📈 Price History",
+            text="Price History",
             font=("Arial", 12),
             bg=COLORS['secondary'],
             fg=COLORS['white'],
@@ -141,7 +141,7 @@ class AdminDashboard:
         self.sales_report_expanded = False
         sales_report_btn = tk.Button(
             menu_frame,
-            text="📊 Sales Report ▼",
+            text="Sales Report ▼",
             font=("Arial", 12),
             bg=COLORS['secondary'],
             fg=COLORS['white'],
@@ -206,7 +206,7 @@ class AdminDashboard:
         # Edit Cashier button
         edit_cashier_btn = tk.Button(
             menu_frame,
-            text="👤 Edit Cashier",
+            text="Edit Cashier",
             font=("Arial", 12),
             bg=COLORS['secondary'],
             fg=COLORS['white'],
@@ -222,7 +222,7 @@ class AdminDashboard:
         # Cashier Activity Log button
         activity_log_btn = tk.Button(
             menu_frame,
-            text="📋 Activity Log",
+            text="Activity Log",
             font=("Arial", 12),
             bg=COLORS['secondary'],
             fg=COLORS['white'],
@@ -238,7 +238,7 @@ class AdminDashboard:
         # Change Password button
         change_password_btn = tk.Button(
             menu_frame,
-            text="🔑 Change Password",
+            text="Change Password",
             font=("Arial", 12),
             bg=COLORS['secondary'],
             fg=COLORS['white'],
@@ -254,7 +254,7 @@ class AdminDashboard:
         # Backup button
         backup_btn = tk.Button(
             menu_frame,
-            text="💾 Backup",
+            text="Backup",
             font=("Arial", 12),
             bg=COLORS['secondary'],
             fg=COLORS['white'],
@@ -274,7 +274,7 @@ class AdminDashboard:
         # Logout button (at bottom)
         logout_btn = tk.Button(
             menu_frame,
-            text="🚪 Logout",
+            text="Logout",
             font=("Arial", 12),
             bg=COLORS['danger'],
             fg=COLORS['white'],
@@ -311,7 +311,7 @@ class AdminDashboard:
         
         search_label = tk.Label(
             search_frame,
-            text="🔍 Search:",
+            text="Search:",
             font=("Arial", 11),
             bg=COLORS['white']
         )
@@ -610,7 +610,7 @@ class AdminDashboard:
         
         add_item_btn = tk.Button(
             qty_frame,
-            text="➕ Add Item",
+            text="Add Item",
             font=("Arial", 9, "bold"),
             bg=COLORS['success'],
             fg=COLORS['white'],
@@ -658,7 +658,7 @@ class AdminDashboard:
         
         add_btn = tk.Button(
             actions_frame,
-            text="➕ Add Qty",
+            text="Add Qty",
             font=("Arial", 10),
             bg=COLORS['success'],
             fg=COLORS['white'],
@@ -670,7 +670,7 @@ class AdminDashboard:
         
         reduce_btn = tk.Button(
             actions_frame,
-            text="➖ Reduce To",
+            text="Reduce To",
             font=("Arial", 10),
             bg=COLORS['warning'],
             fg=COLORS['white'],
@@ -682,7 +682,7 @@ class AdminDashboard:
         
         remove_btn = tk.Button(
             actions_frame,
-            text="❌ Remove",
+            text="Remove",
             font=("Arial", 10),
             bg=COLORS['danger'],
             fg=COLORS['white'],
@@ -718,7 +718,7 @@ class AdminDashboard:
         # Checkout button
         checkout_btn = tk.Button(
             invoice_frame,
-            text="💳 Checkout",
+            text="Checkout",
             font=("Arial", 12, "bold"),
             bg=COLORS['accent'],
             fg=COLORS['white'],
@@ -941,7 +941,7 @@ class AdminDashboard:
         
         tk.Label(
             main_frame,
-            text="✏️ EDIT INVENTORY",
+            text="EDIT INVENTORY",
             font=("Arial", 18, "bold"),
             bg=COLORS['white'],
             fg=COLORS['primary']
@@ -951,7 +951,7 @@ class AdminDashboard:
         search_frame = tk.Frame(main_frame, bg=COLORS['white'])
         search_frame.pack(fill='x', pady=(0, 10))
         
-        tk.Label(search_frame, text="🔍 Search:", bg=COLORS['white'], font=("Arial", 11, "bold")).pack(side='left', padx=(0, 10))
+        tk.Label(search_frame, text="Search:", bg=COLORS['white'], font=("Arial", 11, "bold")).pack(side='left', padx=(0, 10))
         search_var = tk.StringVar()
         search_entry = tk.Entry(search_frame, textvariable=search_var, font=("Arial", 11), width=40)
         search_entry.pack(side='left', ipady=5)
@@ -1072,7 +1072,7 @@ class AdminDashboard:
             
             tk.Label(
                 dialog_frame,
-                text="✏️ EDIT ITEM",
+                text="EDIT ITEM",
                 font=("Arial", 16, "bold"),
                 bg=COLORS['white'],
                 fg=COLORS['primary']
@@ -1196,7 +1196,7 @@ class AdminDashboard:
             
             tk.Button(
                 btn_frame,
-                text="💾 Save Changes",
+                text="Save Changes",
                 font=("Arial", 12, "bold"),
                 bg=COLORS['success'],
                 fg=COLORS['white'],
@@ -1208,7 +1208,7 @@ class AdminDashboard:
             
             tk.Button(
                 btn_frame,
-                text="❌ Cancel",
+                text="Cancel",
                 font=("Arial", 12, "bold"),
                 bg=COLORS['secondary'],
                 fg=COLORS['white'],
@@ -1250,7 +1250,7 @@ class AdminDashboard:
             # Show appropriate warning message
             if sold_count > 0:
                 confirm_message = (
-                    f"⚠️ WARNING: This item has sales history!\n\n"
+                    f"WARNING: This item has sales history!\n\n"
                     f"Item: '{item_name}'\n"
                     f"Sales History: {sold_count} transaction(s)\n\n"
                     f"Due to database constraints, items with sales history cannot be deleted.\n"
@@ -1269,7 +1269,7 @@ class AdminDashboard:
                 )
             
             confirm = messagebox.askyesno(
-                "⚠️ Confirm Delete",
+                "Confirm Delete",
                 confirm_message,
                 icon='warning'
             )
@@ -1307,7 +1307,7 @@ class AdminDashboard:
         
         tk.Button(
             btn_frame,
-            text="✏️ Edit Item",
+            text="Edit Item",
             font=("Arial", 12, "bold"),
             bg=COLORS['primary'],
             fg=COLORS['white'],
@@ -1319,7 +1319,7 @@ class AdminDashboard:
         
         tk.Button(
             btn_frame,
-            text="🗑️ Delete Item",
+            text="Delete Item",
             font=("Arial", 12, "bold"),
             bg=COLORS['danger'],
             fg=COLORS['white'],
@@ -1851,7 +1851,7 @@ class AdminDashboard:
         
         tk.Label(
             main_frame, 
-            text="👤 EDIT CASHIER", 
+            text="EDIT CASHIER", 
             font=("Arial", 16, "bold"), 
             bg=COLORS['white'],
             fg=COLORS['primary']
@@ -1926,7 +1926,7 @@ class AdminDashboard:
                     info_frame.pack(side='left', fill='both', expand=True, padx=15, pady=10)
                     
                     # Username and role
-                    role_icon = "👤" if user['role'] == 'admin' else "💼"
+                    role_icon = "Admin" if user['role'] == 'admin' else "Cashier"
                     role_text = "ADMIN" if user['role'] == 'admin' else "CASHIER"
                     role_color = COLORS['primary'] if user['role'] == 'admin' else COLORS['secondary']
                     
@@ -1958,7 +1958,7 @@ class AdminDashboard:
                         # Edit button
                         edit_btn = tk.Button(
                             btn_frame,
-                            text="✏️ Edit",
+                            text="Edit",
                             font=("Arial", 9, "bold"),
                             bg=COLORS['accent'],
                             fg=COLORS['white'],
@@ -1974,7 +1974,7 @@ class AdminDashboard:
                         if user['is_active'] == 1:
                             deactivate_btn = tk.Button(
                                 btn_frame,
-                                text="🚫 Suspend",
+                                text="Suspend",
                                 font=("Arial", 9, "bold"),
                                 bg=COLORS['warning'],
                                 fg=COLORS['white'],
@@ -1988,7 +1988,7 @@ class AdminDashboard:
                         else:
                             activate_btn = tk.Button(
                                 btn_frame,
-                                text="✅ Reactivate",
+                                text="Reactivate",
                                 font=("Arial", 9, "bold"),
                                 bg=COLORS['success'],
                                 fg=COLORS['white'],
@@ -2003,7 +2003,7 @@ class AdminDashboard:
                         # Delete button (only for users without history)
                         delete_btn = tk.Button(
                             btn_frame,
-                            text="🗄️ Archive",
+                            text="Archive",
                             font=("Arial", 9, "bold"),
                             bg=COLORS['danger'],
                             fg=COLORS['white'],
@@ -2113,7 +2113,7 @@ class AdminDashboard:
             
             tk.Label(
                 edit_frame,
-                text=f"✏️ EDIT USER",
+                text=f"EDIT USER",
                 font=("Arial", 16, "bold"),
                 bg=COLORS['white'],
                 fg=COLORS['primary']
@@ -2256,7 +2256,7 @@ class AdminDashboard:
             
             tk.Button(
                 btn_frame,
-                text="💾 Save Changes",
+                text="Save Changes",
                 font=("Arial", 12, "bold"),
                 bg=COLORS['success'],
                 fg=COLORS['white'],
@@ -2268,7 +2268,7 @@ class AdminDashboard:
             
             tk.Button(
                 btn_frame,
-                text="❌ Cancel",
+                text="Cancel",
                 font=("Arial", 12, "bold"),
                 bg=COLORS['secondary'],
                 fg=COLORS['white'],
@@ -2341,7 +2341,7 @@ class AdminDashboard:
             
             tk.Label(
                 add_frame,
-                text="➕ ADD NEW CASHIER",
+                text="ADD NEW CASHIER",
                 font=("Arial", 14, "bold"),
                 bg=COLORS['white'],
                 fg=COLORS['primary']
@@ -2422,7 +2422,7 @@ class AdminDashboard:
             
             tk.Button(
                 btn_frame,
-                text="➕ Add Cashier",
+                text="Add Cashier",
                 font=("Arial", 12, "bold"),
                 bg=COLORS['success'],
                 fg=COLORS['white'],
@@ -2437,7 +2437,7 @@ class AdminDashboard:
         # Add Cashier Button at bottom
         add_cashier_btn = tk.Button(
             main_frame,
-            text="➕ Add Cashier",
+            text="Add Cashier",
             font=("Arial", 12, "bold"),
             bg=COLORS['success'],
             fg=COLORS['white'],
@@ -2450,7 +2450,7 @@ class AdminDashboard:
         
         tk.Button(
             main_frame,
-            text="🗄️ Archived Cashiers",
+            text="Archived Cashiers",
             font=("Arial", 11),
             bg=COLORS['secondary'],
             fg=COLORS['white'],

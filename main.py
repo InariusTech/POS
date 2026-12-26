@@ -47,7 +47,7 @@ def main():
         db_manager = DatabaseManager(DB_CONFIG)
     except Exception as e:
         error_msg = f"Failed to create database manager:\n{str(e)}\n\nPlease check config.py"
-        print(f"\n❌ ERROR: {error_msg}")
+        print(f"\nERROR: {error_msg}")
         if getattr(sys, 'frozen', False):
             show_error_dialog("Database Configuration Error", error_msg)
         input("\nPress Enter to exit...")
@@ -64,13 +64,13 @@ def main():
             "3. Database 'pos_system' exists\n\n"
             "Run 'python server_setup.py' on the server computer first!"
         )
-        print(f"\n❌ ERROR: {error_msg}")
+        print(f"\nERROR: {error_msg}")
         if getattr(sys, 'frozen', False):
             show_error_dialog("Database Connection Error", error_msg)
         input("\nPress Enter to exit...")
         return
     
-    print("✅ Database connection successful!")
+    print("Database connection successful!")
     
     # Initialize database tables
     print("\nInitializing database tables...")
@@ -78,10 +78,10 @@ def main():
         db_manager.initialize_database()
         run_migrations(db_manager)   # safe upgrade of older databases and restored backups
         db_manager.create_default_admin()
-        print("✅ Database initialized successfully!")
+        print("Database initialized successfully!")
     except Exception as e:
         error_msg = f"Failed to initialize database:\n{str(e)}"
-        print(f"\n❌ ERROR: {error_msg}")
+        print(f"\nERROR: {error_msg}")
         if getattr(sys, 'frozen', False):
             show_error_dialog("Database Initialization Error", error_msg)
         input("\nPress Enter to exit...")
@@ -93,12 +93,12 @@ def main():
         try:
             backup_manager = BackupManager()
             backup_manager.schedule_auto_backup(BACKUP_AUTO_HOUR)
-            print(f"✅ Automatic backup scheduled for {BACKUP_AUTO_HOUR:02d}:00 daily")
+            print(f"Automatic backup scheduled for {BACKUP_AUTO_HOUR:02d}:00 daily")
         except Exception as e:
-            print(f"⚠️  Warning: Could not setup automatic backup: {e}")
+            print(f"Warning: Could not setup automatic backup: {e}")
     
     # Create and run the application
-    print("\n🚀 Starting POS System...")
+    print("\nStarting POS System...")
     print("="*50)
     try:
         root = tk.Tk()
@@ -106,7 +106,7 @@ def main():
         root.mainloop()
     except Exception as e:
         error_msg = f"Application error:\n{str(e)}"
-        print(f"\n❌ ERROR: {error_msg}")
+        print(f"\nERROR: {error_msg}")
         if getattr(sys, 'frozen', False):
             show_error_dialog("Application Error", error_msg)
         raise

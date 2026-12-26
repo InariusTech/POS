@@ -69,7 +69,7 @@ class CashierDashboard:
         # Sale button
         sale_btn = tk.Button(
             menu_frame,
-            text="💳 Sale",
+            text="Sale",
             font=("Arial", 12),
             bg=COLORS['secondary'],
             fg=COLORS['white'],
@@ -85,7 +85,7 @@ class CashierDashboard:
         # Inventory button
         inventory_btn = tk.Button(
             menu_frame,
-            text="📦 Inventory",
+            text="Inventory",
             font=("Arial", 12),
             bg=COLORS['secondary'],
             fg=COLORS['white'],
@@ -101,7 +101,7 @@ class CashierDashboard:
         # Sales Report button (daily only)
         report_btn = tk.Button(
             menu_frame,
-            text="📊 Daily Report",
+            text="Daily Report",
             font=("Arial", 12),
             bg=COLORS['secondary'],
             fg=COLORS['white'],
@@ -117,7 +117,7 @@ class CashierDashboard:
         # Change Password button
         change_pw_btn = tk.Button(
             menu_frame,
-            text="🔑 Change Password",
+            text="Change Password",
             font=("Arial", 12),
             bg=COLORS['secondary'],
             fg=COLORS['white'],
@@ -137,7 +137,7 @@ class CashierDashboard:
         # Logout button (at bottom)
         logout_btn = tk.Button(
             menu_frame,
-            text="🚪 Logout",
+            text="Logout",
             font=("Arial", 12),
             bg=COLORS['danger'],
             fg=COLORS['white'],
@@ -269,7 +269,7 @@ class CashierDashboard:
         
         search_btn = tk.Button(
             search_frame,
-            text="🔍 Search",
+            text="Search",
             font=("Arial", 9),
             bg=COLORS['accent'],
             fg=COLORS['white'],
@@ -424,7 +424,7 @@ class CashierDashboard:
         # Add Item button
         add_item_btn = tk.Button(
             qty_frame,
-            text="➕ Add Item",
+            text="Add Item",
             font=("Arial", 10, "bold"),
             bg=COLORS['success'],
             fg=COLORS['white'],
@@ -476,7 +476,7 @@ class CashierDashboard:
         
         add_btn = tk.Button(
             modify_frame,
-            text="➕ Add Qty",
+            text="Add Qty",
             font=("Arial", 9),
             bg=COLORS['success'],
             fg=COLORS['white'],
@@ -488,7 +488,7 @@ class CashierDashboard:
         
         reduce_btn = tk.Button(
             modify_frame,
-            text="➖ Reduce To",
+            text="Reduce To",
             font=("Arial", 9),
             bg=COLORS['warning'],
             fg=COLORS['white'],
@@ -500,7 +500,7 @@ class CashierDashboard:
         
         remove_btn = tk.Button(
             modify_frame,
-            text="❌ Remove",
+            text="Remove",
             font=("Arial", 9),
             bg=COLORS['danger'],
             fg=COLORS['white'],
@@ -536,7 +536,7 @@ class CashierDashboard:
         # Checkout button
         checkout_btn = tk.Button(
             parent,
-            text="💳 CHECKOUT / PRINT RECEIPT",
+            text="CHECKOUT / PRINT RECEIPT",
             font=("Arial", 13, "bold"),
             bg=COLORS['accent'],
             fg=COLORS['white'],
@@ -848,7 +848,7 @@ class CashierDashboard:
         search_frame = tk.Frame(inventory_frame, bg=COLORS['white'])
         search_frame.pack(fill='x', pady=(0, 20))
         
-        tk.Label(search_frame, text="🔍 Search:", bg=COLORS['white'], font=("Arial", 11)).pack(side='left', padx=(0, 10))
+        tk.Label(search_frame, text="Search:", bg=COLORS['white'], font=("Arial", 11)).pack(side='left', padx=(0, 10))
         
         inventory_search_var = tk.StringVar()
         inventory_search_var.trace_add('write', lambda *args: self.filter_inventory_view(inventory_tree, inventory_search_var.get()))

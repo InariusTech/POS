@@ -58,7 +58,7 @@ class LoginWindow:
                 # Placeholder logo
                 logo_placeholder = tk.Label(
                     logo_frame, 
-                    text="🏪", 
+                    text="POS", 
                     font=("Arial", 48),
                     bg=COLORS['white']
                 )
@@ -67,7 +67,7 @@ class LoginWindow:
             # Fallback placeholder
             logo_placeholder = tk.Label(
                 logo_frame, 
-                text="🏪", 
+                text="POS", 
                 font=("Arial", 48),
                 bg=COLORS['white']
             )
@@ -100,7 +100,7 @@ class LoginWindow:
         # Username
         username_label = tk.Label(
             form_frame,
-            text="👤 Username",
+            text="Username",
             font=("Arial", 12),
             fg=COLORS['text_dark'],
             bg=COLORS['white'],
@@ -119,7 +119,7 @@ class LoginWindow:
         # Password
         password_label = tk.Label(
             form_frame,
-            text="🔒 Password",
+            text="Password",
             font=("Arial", 12),
             fg=COLORS['text_dark'],
             bg=COLORS['white'],
@@ -139,7 +139,7 @@ class LoginWindow:
         # Login button
         self.login_btn = tk.Button(
             form_frame,
-            text="🔘 Login",
+            text="Login",
             font=("Arial", 14, "bold"),
             bg=COLORS['primary'],
             fg=COLORS['white'],

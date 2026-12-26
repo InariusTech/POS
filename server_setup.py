@@ -88,19 +88,19 @@ def setup_database():
         stdout, stderr = process.communicate(input=sql_commands)
         
         if process.returncode == 0:
-            print("\n✅ Database setup completed successfully!")
+            print("\nDatabase setup completed successfully!")
             print(f"\nDatabase Name: {DB_CONFIG['database']}")
             print(f"Database User: {DB_CONFIG['user']}")
             print(f"Database Password: {DB_CONFIG['password']}")
-            print("\n⚠️  IMPORTANT: Change the password in config.py for security!")
+            print("\nIMPORTANT: Change the password in config.py for security!")
             return True
         else:
-            print(f"\n❌ Error setting up database:")
+            print(f"\nError setting up database:")
             print(stderr)
             return False
             
     except Exception as e:
-        print(f"\n❌ Error: {e}")
+        print(f"\nError: {e}")
         return False
 
 def configure_mysql_remote_access():
@@ -137,7 +137,7 @@ def get_server_ip():
         print("="*60)
         print(f"\nServer Hostname: {hostname}")
         print(f"Server IP Address: {ip_address}")
-        print("\n📝 On CLIENT computers:")
+        print("\nOn CLIENT computers:")
         print(f"   Edit config.py and change:")
         print(f"   'host': 'localhost'  →  'host': '{ip_address}'")
         print("="*60)
@@ -161,7 +161,7 @@ def main():
         install_mysql()
         return
     
-    print("\n✅ MySQL is installed")
+    print("\nMySQL is installed")
     
     # Set up database
     if setup_database():
@@ -181,10 +181,10 @@ def main():
         print("   - Edit config.py")
         print("   - Change 'host' to the server IP address")
         print("4. Run 'python main.py' to start the POS system")
-        print("\n✅ Server setup complete!")
+        print("\nServer setup complete!")
         print("="*60)
     else:
-        print("\n❌ Setup failed. Please fix the errors and try again.")
+        print("\nSetup failed. Please fix the errors and try again.")
 
 if __name__ == "__main__":
     main()

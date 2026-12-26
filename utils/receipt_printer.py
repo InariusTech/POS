@@ -136,9 +136,9 @@ class ReceiptPrinter:
         if auto_print:
             print_success = self.print_receipt(filename)
             if print_success:
-                print(f"✓ Receipt printed: {filename}")
+                print(f"Receipt printed: {filename}")
             else:
-                print(f"✗ Print failed, saved: {filename}")
+                print(f"Print failed, saved: {filename}")
         
         return filename
 
@@ -159,8 +159,8 @@ class ReceiptPrinter:
                 return True
                 
             except ImportError:
-                print("⚠ win32api not found. Install: pip install pywin32")
-                print("⚠ Using fallback method (may show Edge briefly)...")
+                print("win32api not found. Install: pip install pywin32")
+                print("Using fallback method (may show Edge briefly)...")
                 
                 # METHOD 2: Fallback (may show Edge popup briefly)
                 try:

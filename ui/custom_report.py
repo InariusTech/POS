@@ -66,7 +66,7 @@ class DatePicker(tk.Frame):
                               relief='solid', borderwidth=1, justify='center')
         self.entry.pack(side='left', ipady=3)
 
-        tk.Button(self, text="📅", font=("Arial", 10), relief='flat', cursor='hand2',
+        tk.Button(self, text="Pick date", font=("Arial", 10), relief='flat', cursor='hand2',
                   bg=COLORS['background'], command=self.open_calendar).pack(side='left', padx=(3, 0))
 
         self.popup = None
